@@ -18,6 +18,7 @@ int main() {
     // Login maksimal 2 kali
     while (percobaanLogin < 2) {
         cout << "=== LOGIN ===" << endl;
+        cout << "OOOOOOOOOOOOOOOOOOOOOOOOOOKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKK GITHUB LKM" << endl;
         cout << "Nama pengguna: ";
         cin >> inputUser;
         cout << "Kata sandi (4 digit): ";
